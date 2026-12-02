@@ -2,7 +2,7 @@
 
 Custom version of CKEditor 5 for the Schulcloud-Verbund-Software-Client.
 
-Built with [CKEditor 5 v48.3.0](https://github.com/ckeditor/ckeditor5/releases/tag/v48.3.0), bundled with Vite and written in TypeScript.
+Built with [CKEditor 5 v49.2.0](https://github.com/ckeditor/ckeditor5/releases/tag/v49.2.0), bundled with Vite and written in TypeScript.
 
 ## Package exports
 
