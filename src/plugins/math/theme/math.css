@@ -1,8 +1,8 @@
 .ck.ck-math-form {
 	display: flex;
 	flex-direction: column;
-	gap: var(--ck-spacing-standard);
-	padding: var(--ck-spacing-standard);
+	gap: var(--ck-spacing-base);
+	padding: var(--ck-spacing-base);
 	box-sizing: border-box;
 	width: 520px;
 	min-width: 320px;
@@ -18,8 +18,8 @@
 }
 
 .ck.ck-math-form .ck-label {
-	padding-left: calc(var(--ck-spacing-standard, 10px) + 1px);
-	margin-bottom: calc(var(--ck-spacing-standard, 10px) * -0.5);
+	padding-left: calc(var(--ck-spacing-base, 10px) + 1px);
+	margin-bottom: calc(var(--ck-spacing-base, 10px) * -0.5);
 }
 
 .ck.ck-math-preview {
@@ -29,7 +29,7 @@
 	min-height: 72px;
 	padding: 0;
 	border: 1px solid var(--ck-color-base-border);
-	border-radius: var(--ck-border-radius);
+	border-radius: var(--ck-border-radius-surface);
 	background: var(--ck-color-base-background);
 }
 
@@ -41,7 +41,7 @@
 	overflow: hidden;
 	pointer-events: none;
 	z-index: calc(var(--ck-z-panel, 999) + 1);
-	padding: calc(var(--ck-spacing-standard, 10px) * 1.5) var(--ck-spacing-large, 16px);
+	padding: calc(var(--ck-spacing-base, 10px) * 1.5) var(--ck-spacing-lg, 16px);
 	text-align: center;
 	line-height: normal;
 }
@@ -52,7 +52,7 @@
 
 .ck-math-preview__rendered .katex {
 	display: inline-block;
-	padding: var(--ck-spacing-small, 6px) 0;
+	padding: var(--ck-spacing-sm, 6px) 0;
 }
 
 .ck.ck-math-preview:empty::before {
@@ -64,7 +64,7 @@
 .ck.ck-math-form__actions {
 	display: flex;
 	justify-content: flex-end;
-	gap: var(--ck-spacing-small);
+	gap: var(--ck-spacing-sm);
 }
 
 .ck-math-tex-inline {
@@ -75,7 +75,7 @@
 
 .ck-math-tex-display {
 	display: block;
-	margin: var(--ck-spacing-standard) 0;
+	margin: var(--ck-spacing-base) 0;
 	text-align: center;
 	line-height: normal;
 }
